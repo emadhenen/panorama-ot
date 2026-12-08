@@ -256,6 +256,6 @@ function init(){
 (window.DATA?Promise.resolve(window.DATA):fetch('data.json').then(r=>r.json())).then(j=>{D=j;init()}).catch(()=>{$('#main').innerHTML='<p class="empty">تعذّر تحميل البيانات. أعد تحميل الصفحة.</p>'});
 }
 </script>
-<script>if("serviceWorker"in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js"))}</script>
+<script>if("serviceWorker"in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}))}</script>
 </body>
 </html>
