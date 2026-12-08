@@ -5,23 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>بانوراما العهد القديم</title>
 <meta name="claude:search" content="دليل دراسي عربي لكل أسفار العهد القديم للخدام، من مقدمة الكتاب المقدس حتى المكابيين. يتصفح القارئ كل سفر مع صور الشرح الأصلية، ويبحث في كل الملاحظات بالكلمات، ويقرأ قسماً خاصاً بنبوات ورموز السيد المسيح، مع تغيير نوع الخط وحجمه وعرض الصور بأسهم. يشبه موقع دراسة الكتاب المقدس بخط زمني ملون للتاريخ.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday study: calm, reverent, clear for servants preparing lessons
    IDEA an illuminated Coptic manuscript: lapis band, gold rule, red cross marks for Christ
    PICTURE a time band of Old Testament history, eras sized to real years, books under each
    COLOUR white ground, lapis blue header field, red for the cross marks, gold hairlines
-   TYPE Reem Kufi for titles, Noto Naskh Arabic for reading
+   TYPE Times New Roman throughout
    LAYOUT laptop: lapis header with search, nav column at the right, reading column; phone: header, menu, content */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1326);--ink:light-dark(#151a2e,#e8ebf5);--mute:light-dark(#596079,#a4abc4);--lapis:light-dark(#1d3d96,#8ea7ff);--band:light-dark(#1d3d96,#17245a);--red:light-dark(#b3261e,#ff8b80);--gold:light-dark(#b8891f,#e2b956);--panel:light-dark(#f3f5fb,#161d38);--line:light-dark(#dde1ee,#28305a);--hl:light-dark(#ffe9a8,#5b4710)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,"Noto Naskh Arabic"),"Traditional Arabic","Segoe UI",Tahoma,sans-serif;font-size:var(--fs,17px);line-height:1.8;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:var(--fs,17px);line-height:1.8;overflow-x:clip}
 a{color:var(--lapis)}
-h1,h2,h3,h4,.kufi{font-family:var(--hfont,"Reem Kufi"),"Noto Naskh Arabic",Tahoma,sans-serif;line-height:1.3;text-wrap:balance}
+h1,h2,h3,h4,.kufi{font-family:"Times New Roman",Times,"Liberation Serif",serif;line-height:1.3;text-wrap:balance}
 header{background:var(--band);color:#fff;padding:22px max(5vw,16px) 26px;border-bottom:3px solid var(--gold)}
 .top{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:14px 32px;align-items:end}
 header h1{margin:0;font-size:clamp(30px,4.4vw,46px);font-weight:700}
@@ -59,7 +57,7 @@ table{font-size:.92em}
 .scroll{overflow-x:auto;margin:12px 0}
 table{border-collapse:collapse;font-size:15.5px;line-height:1.6;min-width:min(100%,520px)}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:start;vertical-align:top}
-th{background:var(--panel);font-family:"Reem Kufi",sans-serif;font-weight:500}
+th{background:var(--panel);font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:500}
 .cr{color:var(--red);font-weight:700}
 .fig-note{display:inline-block;background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:2px 10px;font-size:15px;color:var(--mute)}
 .flash{animation:fl 2.2s ease-out}
@@ -67,7 +65,7 @@ th{background:var(--panel);font-family:"Reem Kufi",sans-serif;font-weight:500}
 mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
 .gal{margin:0 0 26px;background:var(--panel);border-radius:14px;padding:14px}
 .galhd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-.galhd b{font-family:"Reem Kufi",sans-serif;font-weight:500}
+.galhd b{font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:500}
 .galhd span{color:var(--mute);font-size:15px}
 .btns{display:flex;gap:8px}
 button{font:inherit;font-size:15px;min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:0 14px}
@@ -80,7 +78,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .gnav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:12px}
 .gnav button{min-width:64px;min-height:52px;font-size:26px;line-height:1;border-radius:14px;background:var(--lapis);color:var(--bg);border:0}
 .gnav button:disabled{opacity:.3;cursor:default}
-.gnav output{font-family:"Reem Kufi",sans-serif;font-size:18px;min-width:5.5em;text-align:center}
+.gnav output{font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:18px;min-width:5.5em;text-align:center}
 .dots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}
 .dots button{min-width:30px;min-height:30px;padding:0;font-size:13px;border-radius:8px}
 .dots button.on{background:var(--lapis);color:var(--bg);border-color:var(--lapis)}
@@ -95,22 +93,22 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .fp label{display:block;font-size:15px;margin:0 0 4px;color:var(--mute)}
 .fp select{width:100%;font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;margin-bottom:12px}
 .fsz{display:flex;align-items:center;gap:10px}
-.fsz output{flex:1;text-align:center;font-family:"Reem Kufi",sans-serif}
+.fsz output{flex:1;text-align:center;font-family:"Times New Roman",Times,"Liberation Serif",serif}
 .pn{display:flex;justify-content:space-between;gap:12px;margin-top:48px;flex-wrap:wrap}
 .pn a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;max-width:48%}
 .pn small{display:block;color:var(--mute)}
 .res{list-style:none;padding:0;margin:0}
 .res li{padding:12px 0;border-bottom:1px solid var(--line)}
 .res a{text-decoration:none;color:var(--ink);display:block}
-.res b{color:var(--lapis);font-family:"Reem Kufi",sans-serif;font-weight:500;font-size:15px}
+.res b{color:var(--lapis);font-family:"Times New Roman",Times,"Liberation Serif",serif;font-weight:500;font-size:15px}
 .res p{margin:2px 0 0}
 .empty{color:var(--mute)}
 .lede{font-size:19px;max-width:62ch;margin:0 0 22px}
 .tl{margin:10px 0 8px}
 .tlband{display:flex;height:86px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
-.era{display:flex;flex-direction:column;justify-content:flex-end;padding:8px 8px;color:#fff;text-decoration:none;border-inline-start:1px solid rgba(255,255,255,.35);font-family:"Reem Kufi",sans-serif;line-height:1.25;font-size:15px;min-width:54px;transition:filter .2s}
+.era{display:flex;flex-direction:column;justify-content:flex-end;padding:8px 8px;color:#fff;text-decoration:none;border-inline-start:1px solid rgba(255,255,255,.35);font-family:"Times New Roman",Times,"Liberation Serif",serif;line-height:1.25;font-size:15px;min-width:54px;transition:filter .2s}
 .era:hover{filter:brightness(1.15)}
-.era small{font-family:"Noto Naskh Arabic",serif;font-size:13px;opacity:.9}
+.era small{font-family:"Times New Roman",Times,serif;font-size:13px;opacity:.9}
 .tlax{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;margin-top:4px;white-space:nowrap}
 .eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:24px 0}
 .ecard{border:1px solid var(--line);border-radius:12px;padding:12px 14px;border-top:5px solid var(--c)}
@@ -119,14 +117,14 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .ecard a{display:inline-block;margin:2px 0 2px 10px;font-size:16px}
 .cta{display:flex;gap:16px;align-items:center;background:var(--panel);border-radius:14px;padding:16px 18px;border-inline-start:5px solid var(--red);text-decoration:none;color:var(--ink);margin:8px 0 24px}
 .cta .cr{font-size:34px}
-.cta b{font-family:"Reem Kufi",sans-serif;font-size:20px;font-weight:500}
+.cta b{font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:20px;font-weight:500}
 .cta span{display:block;color:var(--mute);font-size:15px}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding:18px max(5vw,16px);text-align:center}
 @media(max-width:900px){
 .wrap{grid-template-columns:minmax(0,1fr);gap:0}
 nav{display:none}
 .menu{display:block;margin-top:14px}
-.menu summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:"Reem Kufi",sans-serif;padding:0 14px;border:1px solid var(--line);border-radius:10px}
+.menu summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:"Times New Roman",Times,"Liberation Serif",serif;padding:0 14px;border:1px solid var(--line);border-radius:10px}
 .menu nav{display:block;position:static;max-height:none;padding:6px 0 10px}
 .top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){
@@ -143,13 +141,12 @@ table{font-size:14px}}
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="بانوراما">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<style>@font-face{font-family:"Noto Naskh Arabic";font-weight:400;src:local("Noto Naskh Arabic"),url(fonts/naskh400.woff) format("woff")}@font-face{font-family:"Noto Naskh Arabic";font-weight:600 700;src:url(fonts/naskh700.woff) format("woff")}@font-face{font-family:"Reem Kufi";src:url(fonts/kufi.woff) format("woff")}</style>
 </head>
 <body>
 <header>
  <div class="top">
   <div><h1><a href="#home">بانوراما العهد القديم</a></h1><p>دليل الخدام لكل أسفار العهد القديم ونبوات السيد المسيح</p></div>
-  <div class="tools"><button type="button" class="fontbtn" id="fb" aria-expanded="false">Aa الخط</button><div class="fp" id="fp" role="dialog" aria-label="إعدادات الخط"><label for="ff">نوع خط القراءة</label><select id="ff"><option value="Noto Naskh Arabic">نسخ (الافتراضي)</option><option value="Amiri">أميري</option><option value="Cairo">القاهرة</option><option value="Tajawal">تجوال</option><option value="Tahoma">خط الجهاز</option></select><label for="hf">خط العناوين</label><select id="hf"><option value="Reem Kufi">كوفي (الافتراضي)</option><option value="Cairo">القاهرة</option><option value="Amiri">أميري</option><option value="Tajawal">تجوال</option></select><label>حجم الخط</label><div class="fsz"><button type="button" id="fm" aria-label="تصغير">−</button><output id="fo">١٧</output><button type="button" id="fpl" aria-label="تكبير">+</button></div><p style="margin:10px 0 0"><button type="button" id="fr">رجوع للافتراضي</button></p></div>
+  <div class="tools"><button type="button" class="fontbtn" id="fb" aria-expanded="false">Aa حجم الخط</button><div class="fp" id="fp" role="dialog" aria-label="حجم الخط"><label>حجم الخط</label><div class="fsz"><button type="button" id="fm" aria-label="تصغير">−</button><output id="fo">١٧</output><button type="button" id="fpl" aria-label="تكبير">+</button></div><p style="margin:10px 0 0"><button type="button" id="fr">رجوع للافتراضي</button></p></div>
   <form class="sbox" id="sf" role="search"><input id="q" type="search" placeholder="ابحث: يوسف، الفصح، ٧٠ أسبوع…" aria-label="بحث في الدليل" autocomplete="off"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></form></div>
  </div>
 </header>
@@ -227,11 +224,10 @@ function search(q){const words=norm(q).split(/\s+/).filter(w=>w.length>0);
  document.querySelectorAll('nav a').forEach(a=>a.classList.remove('on'));}
 function jump(k){const d=$('#doc');if(!d)return;const b=blocks(d)[k];if(b){b.scrollIntoView({block:'center'});b.classList.add('flash')}}
 function fontInit(){
- const K='ot-font-v1';let st={f:'Noto Naskh Arabic',h:'Reem Kufi',z:17};try{Object.assign(st,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
- const apply=()=>{const r=document.documentElement.style;r.setProperty('--font','"'+st.f+'"');r.setProperty('--hfont','"'+st.h+'"');r.setProperty('--fs',st.z+'px');$('#ff').value=st.f;$('#hf').value=st.h;$('#fo').textContent=ar(st.z);try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
- $('#ff').addEventListener('change',e=>{st.f=e.target.value;apply()});$('#hf').addEventListener('change',e=>{st.h=e.target.value;apply()});
+ const K='ot-size-v2';let st={z:17};try{Object.assign(st,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+ const apply=()=>{const r=document.documentElement.style;r.setProperty('--fs',st.z+'px');$('#fo').textContent=ar(st.z);try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
  $('#fm').addEventListener('click',()=>{st.z=Math.max(14,st.z-1);apply()});$('#fpl').addEventListener('click',()=>{st.z=Math.min(26,st.z+1);apply()});
- $('#fr').addEventListener('click',()=>{st={f:'Noto Naskh Arabic',h:'Reem Kufi',z:17};apply()});
+ $('#fr').addEventListener('click',()=>{st={z:17};apply()});
  $('#fb').addEventListener('click',e=>{e.stopPropagation();const o=!$('#fp').classList.contains('open');$('#fp').classList.toggle('open',o);$('#fb').setAttribute('aria-expanded',o)});
  document.addEventListener('click',e=>{if(!e.target.closest('#fp')&&e.target.id!=='fb'){$('#fp').classList.remove('open');$('#fb').setAttribute('aria-expanded','false')}});
  apply()}
