@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>بانوراما العهد القديم</title>
 <meta name="claude:search" content="دليل دراسي عربي لكل أسفار العهد القديم للخدام، من مقدمة الكتاب المقدس حتى المكابيين. يتصفح القارئ كل سفر مع صور الشرح الأصلية، ويبحث في كل الملاحظات بالكلمات، ويقرأ قسماً خاصاً بنبوات ورموز السيد المسيح، مع تغيير نوع الخط وحجمه وعرض الصور بأسهم. يشبه موقع دراسة الكتاب المقدس بخط زمني ملون للتاريخ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday study: calm, reverent, clear for servants preparing lessons
    IDEA an illuminated Coptic manuscript: lapis band, gold rule, red cross marks for Christ
@@ -17,12 +19,12 @@
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:var(--fs,17px);line-height:1.8;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,"Times New Roman"),Times,"Liberation Serif",serif;font-size:var(--fs,17px);line-height:1.8;overflow-x:clip}
 a{color:var(--lapis)}
-h1,h2,h3,h4,.kufi{font-family:"Times New Roman",Times,"Liberation Serif",serif;line-height:1.3;text-wrap:balance}
+h1,h2,h3,h4,.kufi{font-family:var(--hfont,"Times New Roman"),Times,"Liberation Serif",serif;line-height:1.3;text-wrap:balance}
 header{background:var(--band);color:#fff;padding:22px max(5vw,16px) 26px;border-bottom:3px solid var(--gold)}
 .top{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:14px 32px;align-items:end}
-header h1{margin:0;font-size:clamp(30px,4.4vw,46px);font-weight:700}
+header h1{margin:0;font-size:calc(clamp(30px,4.4vw,46px)*var(--hz,1));font-weight:700}
 header h1 a{color:#fff;text-decoration:none}
 header p{margin:4px 0 0;color:#d7def7;font-size:16px}
 .sbox{position:relative}
@@ -42,11 +44,11 @@ nav a.christ.on{background:var(--red);color:var(--bg)}
 .menu{display:none}
 main{padding:26px 0 70px}
 .crumb{color:var(--gold);font-size:15px;margin:0}
-main h2.title{font-size:clamp(30px,4vw,44px);margin:2px 0 18px;color:var(--lapis)}
-.doc h1{font-size:28px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--gold);color:var(--lapis)}
-.doc h2{font-size:23px;margin:28px 0 8px}
-.doc h3{font-size:19px;margin:22px 0 6px}
-.doc h4{font-size:17px;margin:18px 0 4px}
+main h2.title{font-size:calc(clamp(30px,4vw,44px)*var(--hz,1));margin:2px 0 18px;color:var(--lapis)}
+.doc h1{font-size:calc(28px*var(--hz,1));margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--gold);color:var(--lapis)}
+.doc h2{font-size:calc(23px*var(--hz,1));margin:28px 0 8px}
+.doc h3{font-size:calc(19px*var(--hz,1));margin:22px 0 6px}
+.doc h4{font-size:calc(17px*var(--hz,1));margin:18px 0 4px}
 .doc p,.doc li{max-width:72ch}
 .doc{font-size:1em}
 table{font-size:.92em}
@@ -88,11 +90,11 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .lb .gnav{color:#fff}
 .lb .x{position:absolute;top:10px;left:10px;background:#fff;color:#151a2e;border:0;font-size:22px;border-radius:50%}
 .fontbtn{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4);white-space:nowrap}
-.fp{position:absolute;z-index:40;top:100%;right:0;margin-top:8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px;width:min(320px,calc(100vw - 32px));box-shadow:0 10px 30px rgba(0,0,0,.25);display:none}
+.fp{max-height:80vh;overflow:auto;position:absolute;z-index:40;top:100%;right:0;margin-top:8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px;width:min(320px,calc(100vw - 32px));box-shadow:0 10px 30px rgba(0,0,0,.25);display:none}
 .fp.open{display:block}
 .fp label{display:block;font-size:15px;margin:0 0 4px;color:var(--mute)}
 .fp select{width:100%;font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;margin-bottom:12px}
-.fsz{display:flex;align-items:center;gap:10px}
+.fsz{display:flex;align-items:center;gap:10px;margin-bottom:6px}.fp fieldset{border:1px solid var(--line);border-radius:12px;padding:8px 10px 6px;margin:0 0 10px}.fp legend{font-weight:700;color:var(--lapis);padding:0 6px}
 .fsz output{flex:1;text-align:center;font-family:"Times New Roman",Times,"Liberation Serif",serif}
 .pn{display:flex;justify-content:space-between;gap:12px;margin-top:48px;flex-wrap:wrap}
 .pn a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;max-width:48%}
@@ -106,13 +108,13 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .lede{font-size:19px;max-width:62ch;margin:0 0 22px}
 .tl{margin:10px 0 8px}
 .tlband{display:flex;height:86px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
-.era{display:flex;flex-direction:column;justify-content:flex-end;padding:8px 8px;color:#fff;text-decoration:none;border-inline-start:1px solid rgba(255,255,255,.35);font-family:"Times New Roman",Times,"Liberation Serif",serif;line-height:1.25;font-size:15px;min-width:54px;transition:filter .2s}
+.era{display:flex;flex-direction:column;justify-content:flex-end;padding:8px 8px;color:#fff;text-decoration:none;border-inline-start:1px solid rgba(255,255,255,.35);font-family:var(--tfont,"Times New Roman"),Times,"Liberation Serif",serif;line-height:1.25;font-size:calc(15px*var(--tz,1));min-width:54px;transition:filter .2s}
 .era:hover{filter:brightness(1.15)}
-.era small{font-family:"Times New Roman",Times,serif;font-size:13px;opacity:.9}
+.era small{font-family:var(--tfont,"Times New Roman"),Times,"Liberation Serif",serif;font-size:calc(13px*var(--tz,1));opacity:.9}
 .tlax{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;margin-top:4px;white-space:nowrap}
 .eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:24px 0}
 .ecard{border:1px solid var(--line);border-radius:12px;padding:12px 14px;border-top:5px solid var(--c)}
-.ecard h3{margin:0 0 2px;font-size:18px}
+.ecard h3{margin:0 0 2px;font-family:var(--tfont,"Times New Roman"),Times,"Liberation Serif",serif;font-size:calc(18px*var(--tz,1))}
 .ecard p{margin:0 0 6px;color:var(--mute);font-size:15px}
 .ecard a{display:inline-block;margin:2px 0 2px 10px;font-size:16px}
 .cta{display:flex;gap:16px;align-items:center;background:var(--panel);border-radius:14px;padding:16px 18px;border-inline-start:5px solid var(--red);text-decoration:none;color:var(--ink);margin:8px 0 24px}
@@ -146,7 +148,7 @@ table{font-size:14px}}
 <header>
  <div class="top">
   <div><h1><a href="#home">بانوراما العهد القديم</a></h1><p>دليل الخدام لكل أسفار العهد القديم ونبوات السيد المسيح</p></div>
-  <div class="tools"><button type="button" class="fontbtn" id="fb" aria-expanded="false">Aa حجم الخط</button><div class="fp" id="fp" role="dialog" aria-label="حجم الخط"><label>حجم الخط</label><div class="fsz"><button type="button" id="fm" aria-label="تصغير">−</button><output id="fo">١٧</output><button type="button" id="fpl" aria-label="تكبير">+</button></div><p style="margin:10px 0 0"><button type="button" id="fr">رجوع للافتراضي</button></p></div>
+  <div class="tools"><button type="button" class="fontbtn" id="fb" aria-expanded="false">Aa الخط</button><div class="fp" id="fp" role="dialog" aria-label="إعدادات الخط"><fieldset><legend>النصوص</legend><label for="bf">نوع الخط</label><select id="bf"><option value="Times New Roman">Times New Roman</option><option value="Noto Naskh Arabic">نسخ</option><option value="Amiri">أميري</option><option value="Cairo">القاهرة</option><option value="Tajawal">تجوال</option><option value="Reem Kufi">كوفي</option><option value="Tahoma">خط الجهاز</option></select><label>الحجم</label><div class="fsz"><button type="button" data-k="b" data-d="-1" aria-label="تصغير">−</button><output id="bo">١٧</output><button type="button" data-k="b" data-d="1" aria-label="تكبير">+</button></div></fieldset><fieldset><legend>العناوين</legend><label for="hf">نوع الخط</label><select id="hf"><option value="Times New Roman">Times New Roman</option><option value="Noto Naskh Arabic">نسخ</option><option value="Amiri">أميري</option><option value="Cairo">القاهرة</option><option value="Tajawal">تجوال</option><option value="Reem Kufi">كوفي</option><option value="Tahoma">خط الجهاز</option></select><label>الحجم</label><div class="fsz"><button type="button" data-k="h" data-d="-1" aria-label="تصغير">−</button><output id="ho">١٧</output><button type="button" data-k="h" data-d="1" aria-label="تكبير">+</button></div></fieldset><fieldset><legend>عناوين الخط الزمني</legend><label for="tf">نوع الخط</label><select id="tf"><option value="Times New Roman">Times New Roman</option><option value="Noto Naskh Arabic">نسخ</option><option value="Amiri">أميري</option><option value="Cairo">القاهرة</option><option value="Tajawal">تجوال</option><option value="Reem Kufi">كوفي</option><option value="Tahoma">خط الجهاز</option></select><label>الحجم</label><div class="fsz"><button type="button" data-k="t" data-d="-1" aria-label="تصغير">−</button><output id="to">١٧</output><button type="button" data-k="t" data-d="1" aria-label="تكبير">+</button></div></fieldset><p style="margin:4px 0 0"><button type="button" id="fr">رجوع للافتراضي</button></p></div>
   <form class="sbox" id="sf" role="search"><input id="q" type="search" placeholder="ابحث: يوسف، الفصح، ٧٠ أسبوع…" aria-label="بحث في الدليل" autocomplete="off"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></form></div>
  </div>
 </header>
@@ -224,10 +226,13 @@ function search(q){const words=norm(q).split(/\s+/).filter(w=>w.length>0);
  document.querySelectorAll('nav a').forEach(a=>a.classList.remove('on'));}
 function jump(k){const d=$('#doc');if(!d)return;const b=blocks(d)[k];if(b){b.scrollIntoView({block:'center'});b.classList.add('flash')}}
 function fontInit(){
- const K='ot-size-v2';let st={z:17};try{Object.assign(st,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
- const apply=()=>{const r=document.documentElement.style;r.setProperty('--fs',st.z+'px');$('#fo').textContent=ar(st.z);try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
- $('#fm').addEventListener('click',()=>{st.z=Math.max(14,st.z-1);apply()});$('#fpl').addEventListener('click',()=>{st.z=Math.min(26,st.z+1);apply()});
- $('#fr').addEventListener('click',()=>{st={z:17};apply()});
+ const K='ot-font-v3',DEF={bf:'Times New Roman',hf:'Times New Roman',tf:'Times New Roman',bz:17,hz:100,tz:100};let st={...DEF};try{Object.assign(st,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+ const LIM={b:[14,26,1],h:[70,160,10],t:[70,160,10]};
+ const apply=()=>{const r=document.documentElement.style;r.setProperty('--font','"'+st.bf+'"');r.setProperty('--hfont','"'+st.hf+'"');r.setProperty('--tfont','"'+st.tf+'"');r.setProperty('--fs',st.bz+'px');r.setProperty('--hz',st.hz/100);r.setProperty('--tz',st.tz/100);
+  ['b','h','t'].forEach(k=>{$('#'+k+'f').value=st[k+'f'];$('#'+k+'o').textContent=k==='b'?ar(st.bz):ar(st[k+'z'])+'٪'});try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+ ['b','h','t'].forEach(k=>$('#'+k+'f').addEventListener('change',e=>{st[k+'f']=e.target.value;apply()}));
+ document.querySelectorAll('#fp [data-k]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k,[lo,hi,s]=LIM[k];st[k+'z']=Math.min(hi,Math.max(lo,st[k+'z']+s*(+b.dataset.d)));apply()}));
+ $('#fr').addEventListener('click',()=>{st={...DEF};apply()});
  $('#fb').addEventListener('click',e=>{e.stopPropagation();const o=!$('#fp').classList.contains('open');$('#fp').classList.toggle('open',o);$('#fb').setAttribute('aria-expanded',o)});
  document.addEventListener('click',e=>{if(!e.target.closest('#fp')&&e.target.id!=='fb'){$('#fp').classList.remove('open');$('#fb').setAttribute('aria-expanded','false')}});
  apply()}
