@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بانوراما العهد القديم</title>
+<meta name="claude:search" content="دليل دراسي عربي لكل أسفار العهد القديم للخدام، من مقدمة الكتاب المقدس حتى المكابيين. يتصفح القارئ كل سفر مع صور الشرح الأصلية، ويبحث في كل الملاحظات بالكلمات، ويقرأ قسماً خاصاً بنبوات ورموز السيد المسيح، مع تغيير نوع الخط وحجمه وعرض الصور بأسهم. يشبه موقع دراسة الكتاب المقدس بخط زمني ملون للتاريخ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: calm, reverent, clear for servants preparing lessons
+   IDEA an illuminated Coptic manuscript: lapis band, gold rule, red cross marks for Christ
+   PICTURE a time band of Old Testament history, eras sized to real years, books under each
+   COLOUR white ground, lapis blue header field, red for the cross marks, gold hairlines
+   TYPE Reem Kufi for titles, Noto Naskh Arabic for reading
+   LAYOUT laptop: lapis header with search, nav column at the right, reading column; phone: header, menu, content */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1326);--ink:light-dark(#151a2e,#e8ebf5);--mute:light-dark(#596079,#a4abc4);--lapis:light-dark(#1d3d96,#8ea7ff);--band:light-dark(#1d3d96,#17245a);--red:light-dark(#b3261e,#ff8b80);--gold:light-dark(#b8891f,#e2b956);--panel:light-dark(#f3f5fb,#161d38);--line:light-dark(#dde1ee,#28305a);--hl:light-dark(#ffe9a8,#5b4710)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,"Noto Naskh Arabic"),"Traditional Arabic","Segoe UI",Tahoma,sans-serif;font-size:var(--fs,17px);line-height:1.8;overflow-x:clip}
+a{color:var(--lapis)}
+h1,h2,h3,h4,.kufi{font-family:var(--hfont,"Reem Kufi"),"Noto Naskh Arabic",Tahoma,sans-serif;line-height:1.3;text-wrap:balance}
+header{background:var(--band);color:#fff;padding:22px max(5vw,16px) 26px;border-bottom:3px solid var(--gold)}
+.top{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:14px 32px;align-items:end}
+header h1{margin:0;font-size:clamp(30px,4.4vw,46px);font-weight:700}
+header h1 a{color:#fff;text-decoration:none}
+header p{margin:4px 0 0;color:#d7def7;font-size:16px}
+.sbox{position:relative}
+.tools{display:flex;gap:10px;align-items:center;position:relative}
+.tools .sbox{flex:1}
+.sbox input{width:100%;font:inherit;font-size:17px;padding:11px 46px 11px 14px;border-radius:10px;border:2px solid transparent;background:#fff;color:#151a2e;min-height:48px}
+.sbox input:focus{outline:none;border-color:var(--gold)}
+.sbox svg{position:absolute;right:14px;top:14px;width:20px;height:20px;stroke:#596079}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px}
+nav{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:22px 0 40px}
+nav h4{margin:18px 0 4px;font-size:14px;color:var(--gold);font-weight:700}
+nav a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:16px;line-height:1.5}
+nav a:hover{background:var(--panel)}
+nav a.on{background:var(--lapis);color:var(--bg)}
+nav a.christ{color:var(--red);font-weight:700}
+nav a.christ.on{background:var(--red);color:var(--bg)}
+.menu{display:none}
+main{padding:26px 0 70px}
+.crumb{color:var(--gold);font-size:15px;margin:0}
+main h2.title{font-size:clamp(30px,4vw,44px);margin:2px 0 18px;color:var(--lapis)}
+.doc h1{font-size:28px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--gold);color:var(--lapis)}
+.doc h2{font-size:23px;margin:28px 0 8px}
+.doc h3{font-size:19px;margin:22px 0 6px}
+.doc h4{font-size:17px;margin:18px 0 4px}
+.doc p,.doc li{max-width:72ch}
+.doc{font-size:1em}
+table{font-size:.92em}
+.res p{font-size:1em}
+.doc ul,.doc ol{padding-inline-start:26px}
+.doc hr{border:0;border-top:2px dashed var(--line);margin:40px 0}
+.doc blockquote{margin:0;padding:4px 16px;border-inline-start:3px solid var(--gold)}
+.scroll{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;font-size:15.5px;line-height:1.6;min-width:min(100%,520px)}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:start;vertical-align:top}
+th{background:var(--panel);font-family:"Reem Kufi",sans-serif;font-weight:500}
+.cr{color:var(--red);font-weight:700}
+.fig-note{display:inline-block;background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:2px 10px;font-size:15px;color:var(--mute)}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{from{background:var(--hl)}to{background:transparent}}
+mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
+.gal{margin:0 0 26px;background:var(--panel);border-radius:14px;padding:14px}
+.galhd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.galhd b{font-family:"Reem Kufi",sans-serif;font-weight:500}
+.galhd span{color:var(--mute);font-size:15px}
+.btns{display:flex;gap:8px}
+button{font:inherit;font-size:15px;min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:0 14px}
+button:hover{border-color:var(--lapis)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.strip{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 100%;margin:0;scroll-snap-align:start}
+.strip img{width:100%;max-height:72vh;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:10px;border:1px solid var(--line);display:block;cursor:zoom-in}
+.gnav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:12px}
+.gnav button{min-width:64px;min-height:52px;font-size:26px;line-height:1;border-radius:14px;background:var(--lapis);color:var(--bg);border:0}
+.gnav button:disabled{opacity:.3;cursor:default}
+.gnav output{font-family:"Reem Kufi",sans-serif;font-size:18px;min-width:5.5em;text-align:center}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}
+.dots button{min-width:30px;min-height:30px;padding:0;font-size:13px;border-radius:8px}
+.dots button.on{background:var(--lapis);color:var(--bg);border-color:var(--lapis)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(5,8,20,.94);display:none;flex-direction:column;justify-content:center;align-items:center;padding:12px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:calc(100% - 90px);object-fit:contain;background:#fff;border-radius:8px}
+.lb .gnav{color:#fff}
+.lb .x{position:absolute;top:10px;left:10px;background:#fff;color:#151a2e;border:0;font-size:22px;border-radius:50%}
+.fontbtn{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4);white-space:nowrap}
+.fp{position:absolute;z-index:40;top:100%;right:0;margin-top:8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px;width:min(320px,calc(100vw - 32px));box-shadow:0 10px 30px rgba(0,0,0,.25);display:none}
+.fp.open{display:block}
+.fp label{display:block;font-size:15px;margin:0 0 4px;color:var(--mute)}
+.fp select{width:100%;font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;margin-bottom:12px}
+.fsz{display:flex;align-items:center;gap:10px}
+.fsz output{flex:1;text-align:center;font-family:"Reem Kufi",sans-serif}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:48px;flex-wrap:wrap}
+.pn a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;max-width:48%}
+.pn small{display:block;color:var(--mute)}
+.res{list-style:none;padding:0;margin:0}
+.res li{padding:12px 0;border-bottom:1px solid var(--line)}
+.res a{text-decoration:none;color:var(--ink);display:block}
+.res b{color:var(--lapis);font-family:"Reem Kufi",sans-serif;font-weight:500;font-size:15px}
+.res p{margin:2px 0 0}
+.empty{color:var(--mute)}
+.lede{font-size:19px;max-width:62ch;margin:0 0 22px}
+.tl{margin:10px 0 8px}
+.tlband{display:flex;height:86px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.era{display:flex;flex-direction:column;justify-content:flex-end;padding:8px 8px;color:#fff;text-decoration:none;border-inline-start:1px solid rgba(255,255,255,.35);font-family:"Reem Kufi",sans-serif;line-height:1.25;font-size:15px;min-width:54px;transition:filter .2s}
+.era:hover{filter:brightness(1.15)}
+.era small{font-family:"Noto Naskh Arabic",serif;font-size:13px;opacity:.9}
+.tlax{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;margin-top:4px;white-space:nowrap}
+.eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:24px 0}
+.ecard{border:1px solid var(--line);border-radius:12px;padding:12px 14px;border-top:5px solid var(--c)}
+.ecard h3{margin:0 0 2px;font-size:18px}
+.ecard p{margin:0 0 6px;color:var(--mute);font-size:15px}
+.ecard a{display:inline-block;margin:2px 0 2px 10px;font-size:16px}
+.cta{display:flex;gap:16px;align-items:center;background:var(--panel);border-radius:14px;padding:16px 18px;border-inline-start:5px solid var(--red);text-decoration:none;color:var(--ink);margin:8px 0 24px}
+.cta .cr{font-size:34px}
+.cta b{font-family:"Reem Kufi",sans-serif;font-size:20px;font-weight:500}
+.cta span{display:block;color:var(--mute);font-size:15px}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding:18px max(5vw,16px);text-align:center}
+@media(max-width:900px){
+.wrap{grid-template-columns:minmax(0,1fr);gap:0}
+nav{display:none}
+.menu{display:block;margin-top:14px}
+.menu summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:"Reem Kufi",sans-serif;padding:0 14px;border:1px solid var(--line);border-radius:10px}
+.menu nav{display:block;position:static;max-height:none;padding:6px 0 10px}
+.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+.tlband{flex-direction:column;height:auto}
+.era{min-height:44px;flex-direction:row;justify-content:space-between;align-items:center;flex-grow:0!important;border-inline-start:0;border-top:1px solid rgba(255,255,255,.35)}
+.tlax{display:none}
+.pn a{max-width:100%;flex:1 1 100%}
+table{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.flash{animation:none}}
+</style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1d3d96">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="بانوراما">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>@font-face{font-family:"Noto Naskh Arabic";font-weight:400;src:local("Noto Naskh Arabic"),url(fonts/naskh400.woff) format("woff")}@font-face{font-family:"Noto Naskh Arabic";font-weight:600 700;src:url(fonts/naskh700.woff) format("woff")}@font-face{font-family:"Reem Kufi";src:url(fonts/kufi.woff) format("woff")}</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div><h1><a href="#home">بانوراما العهد القديم</a></h1><p>دليل الخدام لكل أسفار العهد القديم ونبوات السيد المسيح</p></div>
+  <div class="tools"><button type="button" class="fontbtn" id="fb" aria-expanded="false">Aa الخط</button><div class="fp" id="fp" role="dialog" aria-label="إعدادات الخط"><label for="ff">نوع خط القراءة</label><select id="ff"><option value="Noto Naskh Arabic">نسخ (الافتراضي)</option><option value="Amiri">أميري</option><option value="Cairo">القاهرة</option><option value="Tajawal">تجوال</option><option value="Tahoma">خط الجهاز</option></select><label for="hf">خط العناوين</label><select id="hf"><option value="Reem Kufi">كوفي (الافتراضي)</option><option value="Cairo">القاهرة</option><option value="Amiri">أميري</option><option value="Tajawal">تجوال</option></select><label>حجم الخط</label><div class="fsz"><button type="button" id="fm" aria-label="تصغير">−</button><output id="fo">١٧</output><button type="button" id="fpl" aria-label="تكبير">+</button></div><p style="margin:10px 0 0"><button type="button" id="fr">رجوع للافتراضي</button></p></div>
+  <form class="sbox" id="sf" role="search"><input id="q" type="search" placeholder="ابحث: يوسف، الفصح، ٧٠ أسبوع…" aria-label="بحث في الدليل" autocomplete="off"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></form></div>
+ </div>
+</header>
+<div class="wrap">
+ <nav id="nav" aria-label="الأسفار"></nav>
+ <main id="main"><p class="empty">جاري تحميل الدليل…</p></main>
+</div>
+<div class="lb" id="lb" role="dialog" aria-label="عرض الصورة"><button type="button" class="x" id="lbx" aria-label="إغلاق">×</button><img id="lbi" alt=""><div class="gnav"><button type="button" id="lbp" aria-label="الصورة السابقة">→</button><output id="lbc"></output><button type="button" id="lbn" aria-label="الصورة التالية">←</button></div></div>
+<footer>من ملاحظات كورس بانوراما العهد القديم، منقولة كما هي. علامة <span class="cr">✝</span> تشير إلى نبوة أو رمز عن السيد المسيح.</footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const AD='٠١٢٣٤٥٦٧٨٩';
+const nchar=c=>{if(/[ً-ٰٟـ]/.test(c))return '';if(/[أإآٱ]/.test(c))return 'ا';if(c==='ى'||c==='ئ')return 'ي';if(c==='ة')return 'ه';if(c==='ؤ')return 'و';const d=AD.indexOf(c);if(d>=0)return String(d);return c.toLowerCase()};
+const norm=s=>{let o='';for(const c of s)o+=nchar(c);return o};
+const ERAS=[
+ {n:'الآباء البطاركة',y:'٢٠٠٠ ق.م',w:500,c:'#7a5a1d',ids:['genesis','job'],d:'آدم ونوح وإبراهيم وإسحق ويعقوب ويوسف'},
+ {n:'موسى ويشوع والقضاة',y:'١٥٠٠ ق.م',w:450,c:'#9a3b1c',ids:['exodus','leviticus','deuteronomy','joshua','judges'],d:'الخروج والبرية ودخول أرض الموعد'},
+ {n:'المملكة الموحدة',y:'١٠٥٠ ق.م',w:120,c:'#1d3d96',ids:['samuel','psalms','solomon'],d:'شاول وداود وسليمان'},
+ {n:'المملكة المنقسمة',y:'٩٣٠ ق.م',w:344,c:'#2d5bb0',ids:['kings','prophets','isaiah','minor'],d:'يهوذا وإسرائيل وعصر الأنبياء'},
+ {n:'السبي',y:'٥٨٦ ق.م',w:60,c:'#5b3a8c',ids:['exile','jeremiah','daniel','ezekiel'],d:'سبي آشور ثم سبي بابل'},
+ {n:'العودة وفارس',y:'٥٣٨ ق.م',w:205,c:'#1f7a6b',ids:['postexile'],d:'زربابل وعزرا ونحميا وأستير'},
+ {n:'اليونان',y:'٣٣٣ ق.م',w:270,c:'#3f6b2a',ids:['sirach'],d:'الإسكندر والمكابيين ويشوع بن سيراخ'},
+ {n:'الرومان والمسيح',y:'٦٣ ق.م',w:63,c:'#b3261e',ids:['christ'],d:'ملء الزمان: مجيء السيد المسيح'}];
+let D=[],IX=[],byId={};
+const sec=id=>byId[id];
+const ar=n=>String(n).replace(/\d/g,d=>AD[d]);
+const src=f=>(window.IMG&&window.IMG[f])||('slides/'+encodeURIComponent(f));
+let gi=0,lbOpen=false;
+function gcount(){const st=$('#strip');return st?st.children.length:0}
+function gshow(i,smooth){const st=$('#strip');if(!st)return;const n=st.children.length;gi=Math.max(0,Math.min(n-1,i));st.children[gi].scrollIntoView({behavior:smooth===false?'auto':'smooth',block:'nearest',inline:'start'});gsync()}
+function gsync(){const n=gcount();if(!n)return;$('#gc').textContent=ar(gi+1)+' / '+ar(n);document.querySelectorAll('.gal .gnav [data-g]').forEach(b=>b.disabled=(+b.dataset.g<0?gi===0:gi===n-1));document.querySelectorAll('.dots button').forEach((b,k)=>b.classList.toggle('on',k===gi));if(lbOpen)lbset()}
+function lbset(){const st=$('#strip');const im=st.children[gi].querySelector('img');$('#lbi').src=im.src;$('#lbi').alt=im.alt;$('#lbc').textContent=ar(gi+1)+' / '+ar(st.children.length);$('#lbp').disabled=gi===0;$('#lbn').disabled=gi===st.children.length-1}
+function lb(o){lbOpen=o;$('#lb').classList.toggle('open',o);if(o){lbset();$('#lbx').focus()}}
+function navHtml(){let g='',h='';for(const s of D){if(s.group!==g){g=s.group;h+='<h4>'+esc(g)+'</h4>'}h+='<a href="#'+s.id+'" data-id="'+s.id+'"'+(s.id==='christ'?' class="christ"':'')+'>'+esc(s.title)+'</a>'}return h}
+function home(){
+ const tot=ERAS.reduce((a,e)=>a+e.w,0);
+ const band=ERAS.map(e=>'<a class="era" href="#'+e.ids[0]+'" style="background:'+e.c+';flex-grow:'+e.w+'" title="'+esc(e.d)+'">'+esc(e.n)+'<small>'+esc(e.y)+'</small></a>').join('');
+ const cards=ERAS.map(e=>'<div class="ecard" style="--c:'+e.c+'"><h3>'+esc(e.n)+'</h3><p>'+esc(e.y)+' · '+esc(e.d)+'</p>'+e.ids.map(i=>'<a href="#'+i+'">'+esc(sec(i).title)+'</a>').join('')+'</div>').join('');
+ const n=D.reduce((a,s)=>a+s.slides.length,0);
+ return '<p class="crumb">الصفحة الرئيسية</p><h2 class="title">رحلة العهد القديم في صفحة واحدة</h2><p class="lede">'+D.length+' قسماً تغطي كل أسفار العهد القديم الـ ٤٦، مع '+n+' صورة شرح من المحاضرات. اضغط على أي فترة في الخط الزمني، أو ابحث بأي كلمة من فوق.</p>'
+ +'<div class="tl"><div class="tlband">'+band+'</div><div class="tlax"><span>٢٠٠٠ ق.م</span><span>١٠٠٠ ق.م</span><span>ميلاد المسيح</span></div></div>'
+ +'<a class="cta" href="#christ"><span class="cr">✝</span><div><b>نبوات ورموز عن السيد المسيح</b><span>كل النبوات والرموز من كل الأسفار مجمّعة في جدول واحد</span></div></a>'
+ +'<div class="eras">'+cards+'<div class="ecard" style="--c:#b8891f"><h3>مقدمات</h3><p>قبل أن تبدأ</p><a href="#intro-bible">مقدمة عن الكتاب المقدس</a><a href="#intro-ot">حكاية العهد القديم</a></div></div>'}
+function gallery(s){if(!s.slides.length)return '';const n=s.slides.length;
+ return '<section class="gal" aria-label="صور الشرح"><div class="galhd"><div><b>صور الشرح من المحاضرة</b> <span>'+n+' صورة · اضغط على الصورة لتكبيرها</span></div></div><div class="strip" id="strip">'
+ +s.slides.map((f,i)=>'<figure><img loading="lazy" data-i="'+i+'" src="'+src(f)+'" alt="صورة '+(i+1)+' من شرح '+esc(s.title)+'" width="1000" height="750"></figure>').join('')+'</div>'
+ +'<div class="gnav"><button type="button" data-g="-1" aria-label="الصورة السابقة">→</button><output id="gc">١ / '+ar(n)+'</output><button type="button" data-g="1" aria-label="الصورة التالية">←</button></div>'
+ +'<div class="dots">'+s.slides.map((f,i)=>'<button type="button" data-d="'+i+'"'+(i?'':' class="on"')+'>'+ar(i+1)+'</button>').join('')+'</div></section>'}
+function page(s){const i=D.indexOf(s),p=D[i-1],n=D[i+1];
+ return '<p class="crumb">'+esc(s.group)+'</p><h2 class="title">'+esc(s.title)+'</h2>'+gallery(s)+'<article class="doc" id="doc">'+s.html+'</article><div class="pn">'
+ +(p?'<a href="#'+p.id+'"><small>السابق</small>'+esc(p.title)+'</a>':'<span></span>')+(n?'<a href="#'+n.id+'"><small>التالي</small>'+esc(n.title)+'</a>':'')+'</div>'}
+function render(){
+ const id=location.hash.slice(1)||'home';const s=sec(id);
+ $('#main').innerHTML=s?page(s):home();gi=0;lb(false);
+ const st=$('#strip');if(st){let t;st.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const w=st.clientWidth;const i=Math.round(Math.abs(st.scrollLeft)/w);if(i!==gi){gi=i;gsync()}},80)});gsync()}
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.id===id));
+ document.title=s?s.title+' · بانوراما العهد القديم':'بانوراما العهد القديم';
+ const m=document.querySelector('.menu');if(m)m.open=false;
+}
+function blocks(root){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,tr')].filter(e=>!e.querySelector('p,li,tr'))}
+function buildIndex(){const dp=new DOMParser();for(const s of D){const doc=dp.parseFromString('<div>'+s.html+'</div>','text/html');blocks(doc.body).forEach((e,k)=>{const t=e.textContent.replace(/\s+/g,' ').trim();if(t)IX.push({s,k,t,n:norm(t)})})}}
+function snippet(t,words){let n='',map=[];[...t].forEach((c,i)=>{const r=nchar(c);for(const x of r){n+=x;map.push(i)}});
+ let ranges=[];for(const w of words){let p=n.indexOf(w);if(p>=0)ranges.push([map[p],map[p+w.length-1]+1])}
+ ranges.sort((a,b)=>a[0]-b[0]);const chars=[...t];const st=Math.max(0,(ranges[0]?ranges[0][0]:0)-70),en=Math.min(chars.length,st+260);
+ let o=st>0?'… ':'',i=st;for(const [a,b] of ranges){if(a<i||a>=en)continue;o+=esc(chars.slice(i,a).join(''))+'<mark>'+esc(chars.slice(a,Math.min(b,en)).join(''))+'</mark>';i=Math.min(b,en)}
+ o+=esc(chars.slice(i,en).join(''))+(en<chars.length?' …':'');return o}
+let lastQ='';
+function search(q){const words=norm(q).split(/\s+/).filter(w=>w.length>0);
+ if(!words.length){render();return}
+ const hits=IX.filter(x=>words.every(w=>x.n.includes(w)));
+ const list=hits.slice(0,80).map((x,j)=>'<li><a href="#'+x.s.id+'" data-k="'+x.k+'"><b>'+esc(x.s.title)+'</b><p>'+snippet(x.t,words)+'</p></a></li>').join('');
+ $('#main').innerHTML='<p class="crumb">نتائج البحث</p><h2 class="title">«'+esc(q)+'»</h2><p class="lede">'+(hits.length?hits.length+' نتيجة'+(hits.length>80?'، أول ٨٠ منها':''):'')+'</p>'+(hits.length?'<ul class="res">'+list+'</ul>':'<p class="empty">لا توجد نتائج. جرّب كلمة أقصر أو اسماً واحداً.</p>');
+ document.querySelectorAll('nav a').forEach(a=>a.classList.remove('on'));}
+function jump(k){const d=$('#doc');if(!d)return;const b=blocks(d)[k];if(b){b.scrollIntoView({block:'center'});b.classList.add('flash')}}
+function fontInit(){
+ const K='ot-font-v1';let st={f:'Noto Naskh Arabic',h:'Reem Kufi',z:17};try{Object.assign(st,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+ const apply=()=>{const r=document.documentElement.style;r.setProperty('--font','"'+st.f+'"');r.setProperty('--hfont','"'+st.h+'"');r.setProperty('--fs',st.z+'px');$('#ff').value=st.f;$('#hf').value=st.h;$('#fo').textContent=ar(st.z);try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+ $('#ff').addEventListener('change',e=>{st.f=e.target.value;apply()});$('#hf').addEventListener('change',e=>{st.h=e.target.value;apply()});
+ $('#fm').addEventListener('click',()=>{st.z=Math.max(14,st.z-1);apply()});$('#fpl').addEventListener('click',()=>{st.z=Math.min(26,st.z+1);apply()});
+ $('#fr').addEventListener('click',()=>{st={f:'Noto Naskh Arabic',h:'Reem Kufi',z:17};apply()});
+ $('#fb').addEventListener('click',e=>{e.stopPropagation();const o=!$('#fp').classList.contains('open');$('#fp').classList.toggle('open',o);$('#fb').setAttribute('aria-expanded',o)});
+ document.addEventListener('click',e=>{if(!e.target.closest('#fp')&&e.target.id!=='fb'){$('#fp').classList.remove('open');$('#fb').setAttribute('aria-expanded','false')}});
+ apply()}
+function init(){
+ byId=Object.fromEntries(D.map(s=>[s.id,s]));
+ const nh=navHtml();$('#nav').innerHTML=nh;
+ const det=document.createElement('details');det.className='menu';det.innerHTML='<summary>كل الأسفار والأقسام</summary><nav aria-label="الأسفار">'+nh+'</nav>';$('#main').before(det);
+ buildIndex();render();
+ addEventListener('hashchange',()=>{if($('#q').value){$('#q').value=''}render();scrollTo(0,0)});
+ let tm;$('#q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>search(e.target.value),160)});
+ $('#sf').addEventListener('submit',e=>{e.preventDefault();search($('#q').value)});
+ $('#main').addEventListener('click',e=>{
+  const g=e.target.closest('[data-g]');if(g){gshow(gi+Number(g.dataset.g));return}
+  const d=e.target.closest('[data-d]');if(d){gshow(+d.dataset.d);return}
+  const im=e.target.closest('.strip img');if(im){gi=+im.dataset.i;lb(true);return}
+  const r=e.target.closest('a[data-k]');if(r){e.preventDefault();const id=r.getAttribute('href').slice(1),k=+r.dataset.k;$('#q').value='';if(location.hash.slice(1)===id)render();else{history.pushState(null,'','#'+id);render()}requestAnimationFrame(()=>jump(k))}});
+ addEventListener('keydown',e=>{if(!gcount()||document.activeElement===$('#q')||e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft'){e.preventDefault();gshow(gi+1)}if(e.key==='ArrowRight'){e.preventDefault();gshow(gi-1)}if(e.key==='Escape')lb(false)});
+ $('#lbp').addEventListener('click',()=>gshow(gi-1,false));$('#lbn').addEventListener('click',()=>gshow(gi+1,false));$('#lbx').addEventListener('click',()=>lb(false));$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')lb(false)});
+ fontInit();
+}
+(window.DATA?Promise.resolve(window.DATA):fetch('data.json').then(r=>r.json())).then(j=>{D=j;init()}).catch(()=>{$('#main').innerHTML='<p class="empty">تعذّر تحميل البيانات. أعد تحميل الصفحة.</p>'});
+}
+</script>
+<script>if("serviceWorker"in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js"))}</script>
+</body>
+</html>
