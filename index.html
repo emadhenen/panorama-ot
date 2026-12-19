@@ -14,7 +14,7 @@
    COLOUR white ground, lapis blue header field, red for the cross marks, gold hairlines
    TYPE Times New Roman throughout
    LAYOUT laptop: lapis header with search, nav column at the right, reading column; phone: header, menu, content */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1326);--ink:light-dark(#151a2e,#e8ebf5);--mute:light-dark(#596079,#a4abc4);--lapis:light-dark(#1d3d96,#8ea7ff);--band:light-dark(#1d3d96,#17245a);--red:light-dark(#b3261e,#ff8b80);--gold:light-dark(#b8891f,#e2b956);--panel:light-dark(#f3f5fb,#161d38);--line:light-dark(#dde1ee,#28305a);--hl:light-dark(#ffe9a8,#5b4710)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1326);--ink:light-dark(#151a2e,#e8ebf5);--mute:light-dark(#596079,#a4abc4);--lapis:light-dark(#1d3d96,#8ea7ff);--band:light-dark(#1d3d96,#17245a);--red:light-dark(#b3261e,#ff8b80);--gold:light-dark(#b8891f,#e2b956);--panel:light-dark(#f3f5fb,#161d38);--line:light-dark(#dde1ee,#28305a);--hl:light-dark(#ffe9a8,#5b4710);--land:light-dark(#f4ecd8,#2a2a2e);--sea:light-dark(#cfe0f3,#16264a);--sea2:light-dark(#8fb3de,#3d5a94)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -122,6 +122,77 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .cta b{font-family:"Times New Roman",Times,"Liberation Serif",serif;font-size:20px;font-weight:500}
 .cta span{display:block;color:var(--mute);font-size:15px}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding:18px max(5vw,16px);text-align:center}
+/* characters library */
+.cta.cl{border-inline-start-color:var(--gold)}
+.cta.cl .ic{font-size:30px;color:var(--gold)}
+.cbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.cbar input{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.chips button{min-height:38px;font-size:15px;border-radius:999px;padding:0 14px}
+.chips button.on{background:var(--c,var(--lapis));border-color:var(--c,var(--lapis));color:#fff}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:0 0 28px}
+.ccard{display:block;border:1px solid var(--line);border-top:5px solid var(--c);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.ccard:hover{border-color:var(--c)}
+.ccard h3{margin:0;font-size:calc(21px*var(--hz,1));color:var(--lapis)}
+.ccard .tt{display:block;color:var(--mute);font-size:15px;line-height:1.5}
+.ccard .er{display:block;font-size:13px;color:var(--c);margin-top:4px}
+.wrote{display:block;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:15px;line-height:1.6}
+.wrote b{color:var(--gold);font-weight:700}
+.idc{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;background:var(--panel);border-radius:14px;padding:14px 18px;margin:0 0 22px;border-inline-start:5px solid var(--c)}
+.idc dt{color:var(--mute);font-size:15px;padding-top:2px}
+.idc dd{margin:0}
+.idc dd.w{color:var(--ink);font-weight:700}
+.bio{font-size:1.06em;max-width:72ch}
+.steps{list-style:none;margin:10px 0 26px;padding:0;position:relative}
+.steps li{position:relative;padding:0 30px 18px 0;max-width:76ch}
+.steps li:before{content:"";position:absolute;right:8px;top:10px;bottom:-10px;width:2px;background:var(--line)}
+.steps li:last-child:before{display:none}
+.steps li:after{content:attr(data-n);position:absolute;right:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--c,var(--lapis));color:#fff;font-size:11px;line-height:18px;text-align:center}
+.steps b{display:block;font-size:1.05em;color:var(--lapis)}
+.steps p{margin:2px 0 4px}
+.ref{display:inline-block;min-height:32px;min-width:0;padding:0 10px;margin:2px 0 2px 6px;border-radius:999px;font-size:14px;background:var(--panel);border:1px solid var(--line);color:var(--lapis);font-family:inherit}
+.ref:hover{border-color:var(--lapis)}
+.box{border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:0 0 22px}
+.box.x{border-color:var(--red);border-inline-start-width:5px}
+.box h3{margin:0 0 6px}
+.box.x h3{color:var(--red)}
+.box ul{margin:0;padding-inline-start:22px}
+.rel{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px}
+.rel a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;min-height:40px;display:flex;align-items:center}
+.rel a:hover{border-color:var(--lapis)}
+.inbook{background:var(--panel);border-radius:12px;padding:10px 14px;margin:0 0 20px}
+.inbook b{color:var(--gold);font-size:15px;margin-inline-end:6px}
+.inbook a{display:inline-block;margin:2px 0 2px 12px}
+.map{margin:6px 0 8px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--sea)}
+.map svg{display:block;width:100%;height:auto}
+.map .land{fill:var(--land)}.map .sea{fill:var(--sea)}.map .riv{fill:none;stroke:var(--sea2);stroke-width:2}
+.map .rt{fill:none;stroke:var(--red);stroke-width:2.5;stroke-dasharray:7 5}
+.map .pt{fill:var(--red);stroke:#fff;stroke-width:2}
+.map .bd{fill:var(--lapis)}.map .bd+text{fill:#fff;font-size:13px;font-weight:700}
+.map .ld{stroke:var(--lapis);stroke-width:1}
+.map .nm{fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--land);stroke-width:3px}
+.route{margin:0 0 24px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 6px;font-size:15px}
+.route li:not(:last-child):after{content:" ←";color:var(--mute)}
+.route span{display:inline-block;min-width:20px;height:20px;line-height:20px;border-radius:50%;background:var(--lapis);color:#fff;font-size:12px;text-align:center;margin-inline-end:4px}
+.tree,.tree ul{list-style:none;margin:0;padding:0}
+.tree ul{display:flex;flex-direction:column;gap:6px;padding-inline-start:22px;border-inline-start:2px solid var(--gold);margin:6px 0 6px 0}
+.tree li{margin:0}
+.tree .nd{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);line-height:1.6;margin:2px 0}
+.tree a.nd{border-color:var(--lapis);font-weight:700;text-decoration:none}
+.tree .nd.hl{background:var(--hl)}
+.tree .nd.cx{border-color:var(--red);color:var(--red);font-weight:700}
+.tree .dn{display:block;color:var(--gold);line-height:1;padding-inline-start:16px;font-size:14px}
+.wt td:first-child{white-space:nowrap;color:var(--mute)}
+.sheet{position:fixed;inset:0;z-index:60;background:rgba(5,8,20,.55);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.sheet .in{background:var(--bg);color:var(--ink);width:min(640px,100%);max-height:78vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px 20px 24px;box-shadow:0 -8px 30px rgba(0,0,0,.3)}
+.sheet .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:-16px;background:var(--bg);padding:4px 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.sheet .hd b{font-size:19px;color:var(--lapis)}
+.sheet .hd small{display:block;color:var(--mute);font-size:14px}
+.sheet p{margin:6px 0}
+.sheet sup{color:var(--gold);font-weight:700;margin-inline-end:4px;font-size:.8em}
+.sheet .src{color:var(--mute);font-size:13px;margin-top:12px}
+@media(min-width:700px){.sheet{align-items:center}.sheet .in{border-radius:18px}}
 @media(max-width:900px){
 .wrap{grid-template-columns:minmax(0,1fr);gap:0}
 nav{display:none}
@@ -157,7 +228,8 @@ table{font-size:14px}}
  <main id="main"><p class="empty">جاري تحميل الدليل…</p></main>
 </div>
 <div class="lb" id="lb" role="dialog" aria-label="عرض الصورة"><button type="button" class="x" id="lbx" aria-label="إغلاق">×</button><img id="lbi" alt=""><div class="gnav"><button type="button" id="lbp" aria-label="الصورة السابقة">→</button><output id="lbc"></output><button type="button" id="lbn" aria-label="الصورة التالية">←</button></div></div>
-<footer>من ملاحظات كورس بانوراما العهد القديم، منقولة كما هي. علامة <span class="cr">✝</span> تشير إلى نبوة أو رمز عن السيد المسيح.</footer>
+<div class="sheet" id="sh" role="dialog" aria-modal="true" aria-labelledby="sht"><div class="in"><div class="hd"><div><b id="sht"></b><small id="shb"></small></div><button type="button" id="shx" aria-label="إغلاق">×</button></div><div id="shv"></div><p class="src">نص الآيات من ترجمة فاندايك العربية.</p></div></div>
+<footer>من ملاحظات كورس بانوراما العهد القديم، منقولة كما هي. علامة <span class="cr">✝</span> تشير إلى نبوة أو رمز عن السيد المسيح. مكتبة الشخصيات: نص الشواهد من ترجمة فاندايك.</footer>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -184,7 +256,7 @@ function gshow(i,smooth){const st=$('#strip');if(!st)return;const n=st.children.
 function gsync(){const n=gcount();if(!n)return;$('#gc').textContent=ar(gi+1)+' / '+ar(n);document.querySelectorAll('.gal .gnav [data-g]').forEach(b=>b.disabled=(+b.dataset.g<0?gi===0:gi===n-1));document.querySelectorAll('.dots button').forEach((b,k)=>b.classList.toggle('on',k===gi));if(lbOpen)lbset()}
 function lbset(){const st=$('#strip');const im=st.children[gi].querySelector('img');$('#lbi').src=im.src;$('#lbi').alt=im.alt;$('#lbc').textContent=ar(gi+1)+' / '+ar(st.children.length);$('#lbp').disabled=gi===0;$('#lbn').disabled=gi===st.children.length-1}
 function lb(o){lbOpen=o;$('#lb').classList.toggle('open',o);if(o){lbset();$('#lbx').focus()}}
-function navHtml(){let g='',h='';for(const s of D){if(s.group!==g){g=s.group;h+='<h4>'+esc(g)+'</h4>'}h+='<a href="#'+s.id+'" data-id="'+s.id+'"'+(s.id==='christ'?' class="christ"':'')+'>'+esc(s.title)+'</a>'}return h}
+function navHtml(){let g='',h='<h4>مكتبة الشخصيات</h4><a href="#characters" data-id="characters">كل الشخصيات</a><a href="#writers" data-id="writers">من كتب الأسفار؟</a><a href="#tree" data-id="tree">شجرة العائلة</a>';for(const s of D){if(s.group!==g){g=s.group;h+='<h4>'+esc(g)+'</h4>'}h+='<a href="#'+s.id+'" data-id="'+s.id+'"'+(s.id==='christ'?' class="christ"':'')+'>'+esc(s.title)+'</a>'}return h}
 function home(){
  const tot=ERAS.reduce((a,e)=>a+e.w,0);
  const band=ERAS.map(e=>'<a class="era" href="#'+e.ids[0]+'" style="background:'+e.c+';flex-grow:'+e.w+'" title="'+esc(e.d)+'">'+esc(e.n)+'<small>'+esc(e.y)+'</small></a>').join('');
@@ -193,6 +265,7 @@ function home(){
  return '<p class="crumb">الصفحة الرئيسية</p><h2 class="title">رحلة العهد القديم في صفحة واحدة</h2><p class="lede">'+D.length+' قسماً تغطي كل أسفار العهد القديم الـ ٤٦، مع '+n+' صورة شرح من المحاضرات. اضغط على أي فترة في الخط الزمني، أو ابحث بأي كلمة من فوق.</p>'
  +'<div class="tl"><div class="tlband">'+band+'</div><div class="tlax"><span>٢٠٠٠ ق.م</span><span>١٠٠٠ ق.م</span><span>ميلاد المسيح</span></div></div>'
  +'<a class="cta" href="#christ"><span class="cr">✝</span><div><b>نبوات ورموز عن السيد المسيح</b><span>كل النبوات والرموز من كل الأسفار مجمّعة في جدول واحد</span></div></a>'
+ +'<a class="cta cl" href="#characters"><span class="ic">👤</span><div><b>مكتبة الشخصيات</b><span>سيرة كل شخصية وأهم محطاتها بالشواهد، والأسفار التي كتبتها، وشجرة العائلة وخرائط الرحلات</span></div></a>'
  +'<div class="eras">'+cards+'<div class="ecard" style="--c:#b8891f"><h3>مقدمات</h3><p>قبل أن تبدأ</p><a href="#intro-bible">مقدمة عن الكتاب المقدس</a><a href="#intro-ot">حكاية العهد القديم</a></div></div>'}
 function gallery(s){if(!s.slides.length)return '';const n=s.slides.length;
  return '<section class="gal" aria-label="صور الشرح"><div class="galhd"><div><b>صور الشرح من المحاضرة</b> <span>'+n+' صورة · اضغط على الصورة لتكبيرها</span></div></div><div class="strip" id="strip">'
@@ -200,14 +273,121 @@ function gallery(s){if(!s.slides.length)return '';const n=s.slides.length;
  +'<div class="gnav"><button type="button" data-g="-1" aria-label="الصورة السابقة">→</button><output id="gc">١ / '+ar(n)+'</output><button type="button" data-g="1" aria-label="الصورة التالية">←</button></div>'
  +'<div class="dots">'+s.slides.map((f,i)=>'<button type="button" data-d="'+i+'"'+(i?'':' class="on"')+'>'+ar(i+1)+'</button>').join('')+'</div></section>'}
 function page(s){const i=D.indexOf(s),p=D[i-1],n=D[i+1];
- return '<p class="crumb">'+esc(s.group)+'</p><h2 class="title">'+esc(s.title)+'</h2>'+gallery(s)+'<article class="doc" id="doc">'+s.html+'</article><div class="pn">'
+ return '<p class="crumb">'+esc(s.group)+'</p><h2 class="title">'+esc(s.title)+'</h2>'+inBook(s)+gallery(s)+'<article class="doc" id="doc">'+s.html+'</article><div class="pn">'
  +(p?'<a href="#'+p.id+'"><small>السابق</small>'+esc(p.title)+'</a>':'<span></span>')+(n?'<a href="#'+n.id+'"><small>التالي</small>'+esc(n.title)+'</a>':'')+'</div>'}
+/* ---------- characters library ---------- */
+let CD=null,CX={},CIX=[];
+const ERA=i=>ERAS[i]||ERAS[0];
+const refBtn=r=>'<button type="button" class="ref" data-r="'+esc(r[0])+'">'+esc(r[1])+'</button>';
+const refs=a=>(a||[]).map(refBtn).join('');
+const clink=(name,id)=>id?'<a href="#c-'+id+'">'+esc(name)+'</a>':esc(name);
+function wroteHtml(c){return c.w.length?'<span class="wrote"><b>✍ كتب:</b> '+c.w.map(esc).join('، ')+'</span>':''}
+function ccard(c){const e=ERA(c.e);return '<a class="ccard" href="#c-'+c.id+'" style="--c:'+e.c+'"><h3>'+esc(c.n)+'</h3><span class="tt">'+esc(c.t)+'</span><span class="er">'+esc(e.n)+'</span>'+wroteHtml(c)+'</a>'}
+let cf={q:'',e:-1,w:false};
+function cfilter(){if(!CD)return [];const ws=norm(cf.q).split(/\s+/).filter(Boolean);
+ return CD.chars.filter(c=>(cf.e<0||c.e===cf.e)&&(!cf.w||c.w.length)&&ws.every(w=>c._n.includes(w)))}
+function cgridHtml(){const l=cfilter();return l.length?l.map(ccard).join(''):'<p class="empty">لا توجد شخصيات مطابقة.</p>'}
+function charIndex(){
+ if(!CD)return '<p class="empty">جاري تحميل مكتبة الشخصيات…</p>';
+ const used=[...new Set(CD.chars.map(c=>c.e))];
+ const chips='<button type="button" data-ce="-1"'+(cf.e<0?' class="on"':'')+'>الكل</button>'+used.map(i=>'<button type="button" data-ce="'+i+'" style="--c:'+ERA(i).c+'"'+(cf.e===i?' class="on"':'')+'>'+esc(ERA(i).n)+'</button>').join('')+'<button type="button" data-cw="1"'+(cf.w?' class="on"':'')+' style="--c:var(--gold)">✍ كتّاب الأسفار فقط</button>';
+ return '<p class="crumb">مكتبة الشخصيات</p><h2 class="title">شخصيات العهد القديم</h2><p class="lede">'+ar(CD.chars.length)+' شخصية: لكل شخصية سيرة مختصرة، وأهم محطات حياتها بالشواهد (اضغط على الشاهد لقراءة الآية)، والدروس الروحية، والرمز للسيد المسيح. ويظهر على كل كارت الأسفار التي كتبتها الشخصية.</p>'
+ +'<div class="rel"><a href="#writers">✍ من كتب أسفار العهد القديم؟</a><a href="#tree">🌳 شجرة العائلة</a></div>'
+ +'<div class="cbar"><input id="cq" type="search" placeholder="ابحث عن شخصية: موسى، النبي الباكي…" aria-label="بحث في الشخصيات" value="'+esc(cf.q)+'" autocomplete="off"></div>'
+ +'<div class="chips" id="cchips">'+chips+'</div><div class="cgrid" id="cgrid">'+cgridHtml()+'</div>'}
+function writersPage(){
+ if(!CD)return '<p class="empty">جاري التحميل…</p>';let g='',h='';
+ for(const [grp,bk,who,id] of CD.writers){if(grp!==g){if(g)h+='</tbody></table></div>';g=grp;h+='<h3>'+esc(grp)+'</h3><div class="scroll"><table class="wt"><thead><tr><th>السفر</th><th>الكاتب</th></tr></thead><tbody>'}
+  h+='<tr><td>'+esc(bk)+'</td><td>'+(id&&CX[id]?'<a href="#c-'+id+'">'+esc(who)+'</a>':esc(who))+'</td></tr>'}
+ h+='</tbody></table></div>';
+ return '<p class="crumb">مكتبة الشخصيات</p><h2 class="title">من كتب أسفار العهد القديم؟</h2><p class="lede">الكاتب كما في ملاحظات الكورس والتقليد الكنسي. اضغط على اسم الكاتب لفتح صفحته في مكتبة الشخصيات.</p><article class="doc">'+h+'</article><div class="pn"><a href="#characters"><small>رجوع</small>كل الشخصيات</a></div>'}
+function treeNode(n,hl){const [label,id,kids]=n;let el;
+ if(id==='christ')el='<a class="nd cx" href="#christ">'+esc(label)+'</a>';
+ else if(id&&CX[id])el='<a class="nd'+(id===hl?' hl':'')+'" href="#c-'+id+'" id="t-'+id+'">'+esc(label)+'</a>';
+ else el='<span class="nd">'+esc(label)+'</span>';
+ if(!kids.length)return el;
+ if(kids.length===1)return el+'<span class="dn" aria-hidden="true">↓</span>'+treeNode(kids[0],hl);
+ return el+'<ul>'+kids.map(k=>'<li>'+treeNode(k,hl)+'</li>').join('')+'</ul>'}
+function treePage(hl){if(!CD)return '<p class="empty">جاري التحميل…</p>';
+ return '<p class="crumb">مكتبة الشخصيات</p><h2 class="title">شجرة العائلة: من آدم إلى المسيح</h2><p class="lede">الخط الرئيسي للأنساب في العهد القديم حتى السيد المسيح (مت ١، لو ٣). الأسماء الملونة لها صفحة في مكتبة الشخصيات، و«…» تعني أجيالاً مختصرة.</p><div class="tree">'+treeNode(CD.tree,hl)+'</div><div class="pn"><a href="#characters"><small>رجوع</small>كل الشخصيات</a></div>'}
+function inTree(n,id){return n[1]===id||n[2].some(k=>inTree(k,id))}
+function mapHtml(keys){
+ if(!keys||!keys.length)return '';const P=CD.places;const pts=keys.map(k=>P[k]);
+ let x0=Math.min(...pts.map(p=>p[1])),x1=Math.max(...pts.map(p=>p[1])),y0=Math.min(...pts.map(p=>p[2])),y1=Math.max(...pts.map(p=>p[2]));
+ const pad=1.1,minSpan=3.2;let cx=(x0+x1)/2,cy=(y0+y1)/2,w=Math.max(x1-x0+2*pad,minSpan),h=Math.max(y1-y0+2*pad,minSpan*0.7);
+ const W=800,cosl=0.85;if(w*cosl/h>W/520)h=w*cosl*520/W;else w=h*W/520/cosl;const H=520;
+ const K=W/(w*cosl);x0=cx-w/2;y1=cy+h/2;
+ const X=l=>((l-x0)*cosl*K).toFixed(1),Y=l=>((y1-l)*K).toFixed(1);
+ const poly=a=>a.map(p=>X(p[0])+','+Y(p[1])).join(' ');
+ let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="خريطة تقريبية لرحلات الشخصية"><rect class="land" width="'+W+'" height="'+H+'"/>';
+ for(const sp of MAPD.sea)s+='<polygon class="sea" points="'+poly(sp)+'"/>';
+ for(const e of MAPD.lakes)s+='<ellipse class="sea" cx="'+X(e[0])+'" cy="'+Y(e[1])+'" rx="'+(e[2]*cosl*K).toFixed(1)+'" ry="'+(e[3]*K).toFixed(1)+'"/>';
+ for(const r of MAPD.rivers)s+='<polyline class="riv" points="'+poly(r)+'"/>';
+ s+='<polyline class="rt" points="'+pts.map(p=>X(p[1])+','+Y(p[2])).join(' ')+'"/>';
+ const uniq=[];keys.forEach((k,i)=>{let u=uniq.find(x=>x.k===k);if(!u){u={k,n:[]};uniq.push(u)}u.n.push(i+1)});
+ const placed=[];
+ for(const u of uniq){const p=P[u.k],px=+X(p[1]),py=+Y(p[2]);let bx=px,by=py-20;
+  while(placed.some(q=>Math.abs(q[0]-bx)<34&&Math.abs(q[1]-by)<22))by-=22;
+  placed.push([bx,by]);
+  s+='<circle class="pt" cx="'+px+'" cy="'+py+'" r="5"/>';
+  if(Math.abs(by-(py-20))>1)s+='<line class="ld" x1="'+px+'" y1="'+py+'" x2="'+bx+'" y2="'+by+'"/>';
+  const lab=u.n.map(ar).join('،');const bw=10+lab.length*8;
+  s+='<rect class="bd" x="'+(bx-bw/2)+'" y="'+(by-10)+'" width="'+bw+'" height="20" rx="10"/><text x="'+bx+'" y="'+(by+5)+'" text-anchor="middle">'+lab+'</text>'}
+ s+='</svg>';
+ return '<h3>خريطة الرحلات</h3><div class="map">'+s+'</div><ol class="route">'+keys.map((k,i)=>'<li><span>'+ar(i+1)+'</span>'+esc(P[k][0])+'</li>').join('')+'</ol>'}
+function charPage(c){const e=ERA(c.e),i=CD.chars.indexOf(c),p=CD.chars[i-1],n=CD.chars[i+1];
+ const fam=c.f.map(([lab,ns])=>'<dt>'+esc(lab)+'</dt><dd>'+ns.map(([nm,id])=>clink(nm,id)).join('، ')+'</dd>').join('');
+ const books=c.s.filter(sec).map(id=>'<a href="#'+id+'">'+esc(sec(id).title)+'</a>').join('، ');
+ let h='<p class="crumb"><a href="#characters">مكتبة الشخصيات</a> · '+esc(e.n)+'</p><h2 class="title">'+esc(c.n)+'</h2>'
+ +'<dl class="idc" style="--c:'+e.c+'"><dt>اللقب</dt><dd>'+esc(c.t)+'</dd>'+(c.m?'<dt>معنى الاسم</dt><dd>'+esc(c.m)+'</dd>':'')+'<dt>الحقبة</dt><dd>'+esc(e.n)+(c.d?' · '+esc(c.d):'')+'</dd>'+fam
+ +(books?'<dt>في الدليل</dt><dd>'+books+'</dd>':'')+(c.w.length?'<dt>✍ كتب</dt><dd class="w">'+c.w.map(esc).join('، ')+'</dd>':'')+'</dl>'
+ +'<h3>السيرة</h3><p class="bio">'+esc(c.b)+'</p>'
+ +'<h3>أهم المحطات</h3><ol class="steps" style="--c:'+e.c+'">'+c.st.map((s,k)=>'<li data-n="'+ar(k+1)+'"><b>'+esc(s[0])+'</b><p>'+esc(s[1])+'</p>'+refs(s[2])+'</li>').join('')+'</ol>'
+ +(c.l.length?'<div class="box"><h3>دروس روحية</h3><ul>'+c.l.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>':'')
+ +(c.x&&c.x.length?'<div class="box x"><h3><span class="cr">✝</span> رمز للسيد المسيح</h3><p>'+esc(c.x[0])+'</p>'+refs(c.x[1])+'</div>':'')
+ +mapHtml(c.j)
+ +(inTree(CD.tree,c.id)?'<p><a href="#tree/'+c.id+'">🌳 مكانه في شجرة العائلة</a></p>':'')
+ +(c.r.length?'<h3>شخصيات مرتبطة</h3><div class="rel">'+c.r.filter(r=>CX[r]).map(r=>'<a href="#c-'+r+'">'+esc(CX[r].n)+'</a>').join('')+'</div>':'')
+ +'<div class="pn">'+(p?'<a href="#c-'+p.id+'"><small>الشخصية السابقة</small>'+esc(p.n)+'</a>':'<span></span>')+(n?'<a href="#c-'+n.id+'"><small>الشخصية التالية</small>'+esc(n.n)+'</a>':'')+'</div>';
+ return h}
+function inBook(s){if(!CD)return '';const l=CD.chars.filter(c=>c.s.includes(s.id));return l.length?'<div class="inbook"><b>شخصيات هذا القسم:</b>'+l.map(c=>'<a href="#c-'+c.id+'">'+esc(c.n)+'</a>').join('')+'</div>':''}
+function openRef(k){const v=CD&&CD.verses[k];if(!v)return;const b=document.querySelector('.ref[data-r="'+CSS.escape(k)+'"]');
+ $('#sht').textContent=b?b.textContent:k;$('#shb').textContent=v.b;
+ $('#shv').innerHTML=v.na?'<p class="empty">هذا الشاهد من الأسفار القانونية الثانية (غير موجودة في ترجمة فاندايك)، فارجع إليه في الكتاب المقدس الذي يحتوي عليها.</p>':v.v.map(([n,t])=>'<p><sup>'+ar(n)+'</sup>'+esc(t)+'</p>').join('');
+ $('#sh').classList.add('open');$('#shx').focus()}
+function closeRef(){$('#sh').classList.remove('open')}
+function charsInit(j){CD=j;CX=Object.fromEntries(j.chars.map(c=>[c.id,c]));
+ for(const c of j.chars){c._n=norm([c.n,c.t,c.m].join(' '));CIX.push({c,t:[c.n,c.t,c.m,c.b,...c.st.map(s=>s[0]+' '+s[1])].join(' • ')});}
+ CIX.forEach(x=>x.n=norm(x.t));
+ const nh=navHtml();$('#nav').innerHTML=nh;const mn=document.querySelector('.menu nav');if(mn)mn.innerHTML=nh;
+ if(!$('#q').value)render()}
+const MAPD={sea:[
+ [[20,31],[29.9,31.2],[31,31.6],[32.3,31.3],[33.5,31.1],[34.2,31.3],[34.6,31.8],[34.75,32.05],[34.9,32.5],[35,32.8],[35.1,33.1],[35.2,33.3],[35.4,33.6],[35.5,33.9],[35.65,34.4],[35.85,34.9],[35.9,35.4],[35.8,35.9],[36,36.3],[36.2,36.6],[35.8,36.8],[34.6,36.8],[33.5,36.2],[32.5,36.1],[31,36.8],[29.5,36.3],[20,36.6]],
+ [[32.55,29.95],[32.7,29.5],[33.2,28.6],[33.8,27.5],[34.3,26.4],[35,24.9],[35.6,23],[38.5,20],[39,22],[37.6,24],[37.3,25],[36.6,25.8],[35.8,27],[35.2,28],[34.95,29],[35,29.55],[34.85,29.4],[34.6,28.7],[34.4,28.1],[34.25,27.85],[33.6,28.4],[33,29],[32.6,29.9]],
+ [[47.9,29.9],[48.6,29.95],[49.4,30.1],[50.2,29.4],[51.5,27.8],[56,26.5],[56,20],[51,24],[50,26.2],[49.6,27],[48.8,27.8],[48.4,28.5],[47.9,29.3]],
+ [[52,36.7],[50.5,37.1],[49.5,37.5],[49,38.4],[49.3,40],[52,42],[54,40],[54,36.8]]],
+ lakes:[[35.5,31.5,.09,.3],[35.58,32.82,.06,.09],[33.25,35.1,.9,.3]],
+ rivers:[[[31.2,30.1],[31.25,29],[30.8,28],[31,27.2],[32.8,26],[32.9,24],[32.9,20]],[[31.2,30.1],[30.4,31.4]],[[31.2,30.1],[31.8,31.5]],
+ [[38,38.5],[38.3,37],[38.1,36.4],[39,35.95],[40.1,35.3],[40.9,34.4],[42,34.2],[43,33.4],[43.8,33],[44.4,32.5],[45.4,31.4],[46.2,31],[47.4,31],[47.8,30.5],[48.5,29.95]],
+ [[40.2,38.5],[40.2,37.9],[41.2,37.6],[42.4,37.2],[43.1,36.4],[43.3,35.5],[43.8,34.6],[44.4,33.3],[45.4,32.5],[46.6,31.8],[47.4,31]],
+ [[35.58,32.75],[35.55,32.3],[35.56,31.8]]]};
+/* ---------- end characters ---------- */
 function render(){
  const id=location.hash.slice(1)||'home';const s=sec(id);
- $('#main').innerHTML=s?page(s):home();gi=0;lb(false);
+ let html;
+ if(s)html=page(s);
+ else if(id==='characters')html=charIndex();
+ else if(id==='writers')html=writersPage();
+ else if(id==='tree'||id.startsWith('tree/'))html=treePage(id.slice(5));
+ else if(id.startsWith('c-'))html=CD?(CX[id.slice(2)]?charPage(CX[id.slice(2)]):home()):'<p class="empty">جاري تحميل مكتبة الشخصيات…</p>';
+ else html=home();
+ $('#main').innerHTML=html;gi=0;lb(false);closeRef();
+ if(id.startsWith('tree/')){const t=document.getElementById('t-'+id.slice(5));if(t)requestAnimationFrame(()=>t.scrollIntoView({block:'center'}))}
  const st=$('#strip');if(st){let t;st.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const w=st.clientWidth;const i=Math.round(Math.abs(st.scrollLeft)/w);if(i!==gi){gi=i;gsync()}},80)});gsync()}
- document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.id===id));
- document.title=s?s.title+' · بانوراما العهد القديم':'بانوراما العهد القديم';
+ const nid=id.startsWith('c-')?'characters':id.startsWith('tree')?'tree':id;
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.id===nid));
+ const ch=id.startsWith('c-')&&CX[id.slice(2)];
+ document.title=(s?s.title+' · ':ch?ch.n+' · ':id==='characters'?'مكتبة الشخصيات · ':'')+'بانوراما العهد القديم';
  const m=document.querySelector('.menu');if(m)m.open=false;
 }
 function blocks(root){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,tr')].filter(e=>!e.querySelector('p,li,tr'))}
@@ -221,8 +401,10 @@ let lastQ='';
 function search(q){const words=norm(q).split(/\s+/).filter(w=>w.length>0);
  if(!words.length){render();return}
  const hits=IX.filter(x=>words.every(w=>x.n.includes(w)));
- const list=hits.slice(0,80).map((x,j)=>'<li><a href="#'+x.s.id+'" data-k="'+x.k+'"><b>'+esc(x.s.title)+'</b><p>'+snippet(x.t,words)+'</p></a></li>').join('');
- $('#main').innerHTML='<p class="crumb">نتائج البحث</p><h2 class="title">«'+esc(q)+'»</h2><p class="lede">'+(hits.length?hits.length+' نتيجة'+(hits.length>80?'، أول ٨٠ منها':''):'')+'</p>'+(hits.length?'<ul class="res">'+list+'</ul>':'<p class="empty">لا توجد نتائج. جرّب كلمة أقصر أو اسماً واحداً.</p>');
+ const ch=CIX.filter(x=>words.every(w=>x.n.includes(w)));
+ const clist=ch.map(x=>'<li><a href="#c-'+x.c.id+'"><b>مكتبة الشخصيات · '+esc(x.c.n)+'</b><p>'+snippet(x.t,words)+'</p></a></li>').join('');
+ const list=clist+hits.slice(0,80).map((x,j)=>'<li><a href="#'+x.s.id+'" data-k="'+x.k+'"><b>'+esc(x.s.title)+'</b><p>'+snippet(x.t,words)+'</p></a></li>').join('');
+ $('#main').innerHTML='<p class="crumb">نتائج البحث</p><h2 class="title">«'+esc(q)+'»</h2><p class="lede">'+(hits.length+ch.length?(hits.length+ch.length)+' نتيجة'+(ch.length?' (منها '+ch.length+' شخصية)':'')+(hits.length>80?'، أول ٨٠ من الدليل':''):'')+'</p>'+(hits.length+ch.length?'<ul class="res">'+list+'</ul>':'<p class="empty">لا توجد نتائج. جرّب كلمة أقصر أو اسماً واحداً.</p>');
  document.querySelectorAll('nav a').forEach(a=>a.classList.remove('on'));}
 function jump(k){const d=$('#doc');if(!d)return;const b=blocks(d)[k];if(b){b.scrollIntoView({block:'center'});b.classList.add('flash')}}
 function fontInit(){
@@ -245,12 +427,19 @@ function init(){
  let tm;$('#q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>search(e.target.value),160)});
  $('#sf').addEventListener('submit',e=>{e.preventDefault();search($('#q').value)});
  $('#main').addEventListener('click',e=>{
+  const rf=e.target.closest('.ref[data-r]');if(rf){openRef(rf.dataset.r);return}
+  const ce=e.target.closest('[data-ce]');if(ce){cf.e=+ce.dataset.ce;$('#main').innerHTML=charIndex();return}
+  const cw=e.target.closest('[data-cw]');if(cw){cf.w=!cf.w;$('#main').innerHTML=charIndex();return}
   const g=e.target.closest('[data-g]');if(g){gshow(gi+Number(g.dataset.g));return}
-  const d=e.target.closest('[data-d]');if(d){gshow(+d.dataset.d);return}
+  const d=e.target.closest('.dots [data-d]');if(d){gshow(+d.dataset.d);return}
   const im=e.target.closest('.strip img');if(im){gi=+im.dataset.i;lb(true);return}
   const r=e.target.closest('a[data-k]');if(r){e.preventDefault();const id=r.getAttribute('href').slice(1),k=+r.dataset.k;$('#q').value='';if(location.hash.slice(1)===id)render();else{history.pushState(null,'','#'+id);render()}requestAnimationFrame(()=>jump(k))}});
  addEventListener('keydown',e=>{if(!gcount()||document.activeElement===$('#q')||e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft'){e.preventDefault();gshow(gi+1)}if(e.key==='ArrowRight'){e.preventDefault();gshow(gi-1)}if(e.key==='Escape')lb(false)});
  $('#lbp').addEventListener('click',()=>gshow(gi-1,false));$('#lbn').addEventListener('click',()=>gshow(gi+1,false));$('#lbx').addEventListener('click',()=>lb(false));$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')lb(false)});
+ $('#main').addEventListener('input',e=>{if(e.target.id==='cq'){cf.q=e.target.value;$('#cgrid').innerHTML=cgridHtml()}});
+ $('#shx').addEventListener('click',closeRef);$('#sh').addEventListener('click',e=>{if(e.target.id==='sh')closeRef()});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#sh').classList.contains('open'))closeRef()});
+ fetch('characters.json').then(r=>r.json()).then(charsInit).catch(()=>{});
  fontInit();
 }
 (window.DATA?Promise.resolve(window.DATA):fetch('data.json').then(r=>r.json())).then(j=>{D=j;init()}).catch(()=>{$('#main').innerHTML='<p class="empty">تعذّر تحميل البيانات. أعد تحميل الصفحة.</p>'});
