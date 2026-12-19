@@ -228,8 +228,8 @@ table{font-size:14px}}
  <main id="main"><p class="empty">جاري تحميل الدليل…</p></main>
 </div>
 <div class="lb" id="lb" role="dialog" aria-label="عرض الصورة"><button type="button" class="x" id="lbx" aria-label="إغلاق">×</button><img id="lbi" alt=""><div class="gnav"><button type="button" id="lbp" aria-label="الصورة السابقة">→</button><output id="lbc"></output><button type="button" id="lbn" aria-label="الصورة التالية">←</button></div></div>
-<div class="sheet" id="sh" role="dialog" aria-modal="true" aria-labelledby="sht"><div class="in"><div class="hd"><div><b id="sht"></b><small id="shb"></small></div><button type="button" id="shx" aria-label="إغلاق">×</button></div><div id="shv"></div><p class="src">نص الآيات من ترجمة فاندايك العربية.</p></div></div>
-<footer>من ملاحظات كورس بانوراما العهد القديم، منقولة كما هي. علامة <span class="cr">✝</span> تشير إلى نبوة أو رمز عن السيد المسيح. مكتبة الشخصيات: نص الشواهد من ترجمة فاندايك.</footer>
+<div class="sheet" id="sh" role="dialog" aria-modal="true" aria-labelledby="sht"><div class="in"><div class="hd"><div><b id="sht"></b><small id="shb"></small></div><button type="button" id="shx" aria-label="إغلاق">×</button></div><div id="shv"></div><p class="src" id="src"></p></div></div>
+<footer>من ملاحظات كورس بانوراما العهد القديم، منقولة كما هي. علامة <span class="cr">✝</span> تشير إلى نبوة أو رمز عن السيد المسيح. مكتبة الشخصيات: نص الشواهد من ترجمة فاندايك، والأسفار القانونية الثانية من نسخة الكنيسة.</footer>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -353,7 +353,8 @@ function charPage(c){const e=ERA(c.e),i=CD.chars.indexOf(c),p=CD.chars[i-1],n=CD
 function inBook(s){if(!CD)return '';const l=CD.chars.filter(c=>c.s.includes(s.id));return l.length?'<div class="inbook"><b>شخصيات هذا القسم:</b>'+l.map(c=>'<a href="#c-'+c.id+'">'+esc(c.n)+'</a>').join('')+'</div>':''}
 function openRef(k){const v=CD&&CD.verses[k];if(!v)return;const b=document.querySelector('.ref[data-r="'+CSS.escape(k)+'"]');
  $('#sht').textContent=b?b.textContent:k;$('#shb').textContent=v.b;
- $('#shv').innerHTML=v.na?'<p class="empty">هذا الشاهد من الأسفار القانونية الثانية (غير موجودة في ترجمة فاندايك)، فارجع إليه في الكتاب المقدس الذي يحتوي عليها.</p>':v.v.map(([n,t])=>'<p><sup>'+ar(n)+'</sup>'+esc(t)+'</p>').join('');
+ $('#src').textContent=v.na?'':v.dc?'نص الآيات من الأسفار القانونية الثانية.':'نص الآيات من ترجمة فاندايك العربية.';
+ $('#shv').innerHTML=v.na?'<p class="empty">نص هذا السفر لم يُضف إلى التطبيق بعد، فارجع إليه في الكتاب المقدس.</p>':v.v.map(([n,t])=>'<p><sup>'+ar(n)+'</sup>'+esc(t)+'</p>').join('');
  $('#sh').classList.add('open');$('#shx').focus()}
 function closeRef(){$('#sh').classList.remove('open')}
 function charsInit(j){CD=j;CX=Object.fromEntries(j.chars.map(c=>[c.id,c]));
